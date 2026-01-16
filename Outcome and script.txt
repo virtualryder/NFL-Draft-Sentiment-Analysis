@@ -1,0 +1,43 @@
+In this section, the mentor will provide a walkthrough of the notebook. This will include step-by-step guidance on the workflow for the NFL Draft Sentiment Analysis, covering:
+
+Data Preparation: Cleaning and preprocessing the dataset, including tokenization, stop word removal and lemmatization.
+Sentiment Analysis Model: Applying VADER for sentiment classification.
+Player Ranking: Sorting players based on percent_positive and overall_sentiment_score.
+Visualization: Creating charts for sentiment trends per player.
+Conclusion on how this analysis can be used in fantasy football, betting, and scouting
+
+Scenario Setup
+Imagine you are an NFL team manager preparing for the upcoming NFL draft*. Your goal is to analyze player sentiment from fan discussions, expert reviews, and social media to make informed decisions.
+
+*The NFL Draft is an annual event where teams select eligible college football players to join the league, aiming to strengthen their teams.
+
+Overview
+The National Football League (NFL) Draft is one of the most anticipated events in professional football, where teams strategically select players to strengthen their rosters. However, beyond traditional scouting reports and performance metrics, public sentiment plays a crucial role in assessing a player's marketability, fan support, and potential impact.
+
+To gain deeper insights, this study leverages Natural Language Processing (NLP) on Reddit discussions—a platform where fans, analysts, and experts actively debate NFL draft picks. Given the vast volume of unstructured text, manually processing these insights would be time consuming.
+
+To address this challenge, the organization sought an AI-driven solution leveraging Natural Language Processing (NLP). By implementing traditional NLP techniques, the goal was to automate text classification and sentiment analysis to enhance decision-making and engagement.
+
+In this study, a dataset containing thousands of text records from NFL-related sources was identified. The goal is to develop an AI-driven system that classifies sentiments, extracts key insights, and enhances decision-making processes for teams and analysts.
+
+By implementing NLP techniques, the NFL aimed to achieve high accuracy in text classification, player sentiment analysis, and keyword extraction. The successful adoption of AI-powered text analysis could further enable predictive analytics, fan engagement insights, and data-driven decision-making for teams and management.
+
+This AI-powered transformation not only streamlined data processing but also positioned the NFL as a tech-driven organization leveraging AI to optimize sports analytics and enhance fan engagement.
+
+Key Outcomes
+Understanding NLP Workflows and learn how AI models can process and classify large volumes of unstructured text efficiently.
+
+Learn how businesses and sports analysts utilize AI-driven sentiment analysis to evaluate players, teams, and public perception.
+
+Explore predictive capabilities for team management and fan engagement using NLP.
+
+Methodology Overview
+📌 1. Function Definitions
+
+Define functions to apply sentiment analysis models and count positive, neutral, and negative comments separately
+
+📌 2. Sentiment Analysis
+
+Using a pre-trained sentiment analysis model to classify sentiments.
+
+we will use pandas, numpy, nltk, and vader as part of the process.   I want you to first review the data, provide me with a high level understanding of it, then I want to use stop word, lemmatization, and any other technique you recommend to ensure there is no data missing, and we wont run into issue once we start reviewing with an AI model.   I need this all to be written in a new jupyter notebook called NFL-Draft-Week5-Analysis.   I want to review the data, do exploratory data analysis on it, get it ready for processing, and then define a sentiment analysis score on the data where relevant, having a score closer to 1 as completely positive. can you visualize the scores, list the top 20 positive players, and any other visualization you believe is needed. can we also run this through a gpt based classifier as a 2nd test.   i then want you to run through it fully, ensuring that we get good results, then publish the outcomes.   ultimately I want to publish this to my GitHub repository for review and class credit. use textblob and NER to extract player/team mentions. 
